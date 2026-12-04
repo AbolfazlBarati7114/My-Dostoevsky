@@ -1,0 +1,302 @@
+@font-face {
+    font-family: "RobotoRegular";
+    src: url("../fonts/static/Roboto_SemiCondensed-Regular.ttf");
+}
+
+@media only screen and (max-width: 412px) {
+
+
+    * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+        font-size: 17px;
+        font-family: "RobotoRegular";
+        /* color2 : DACAA2 */
+        transition: all 1s;
+    }
+
+    .Header {
+        position: relative;
+        /* background-color: rgba(165, 96, 96, 0.781); */
+        width: 412px;
+        z-index: 10;
+        height: 47px;
+        position: fixed;
+    }
+
+    .TextWel {
+        color: #ffff;
+        position: absolute;
+        left: -80px;
+        /* background-color: red; */
+        padding: 16px 0px;
+        transition: all .7s;
+        letter-spacing: 1.5px;
+    }
+
+    .TextMeeting {
+        color: #ffff;
+        position: absolute;
+        left: -170px;
+        /* background-color: red; */
+        padding: 16px 0px;
+        transition: all 0.7s;
+        letter-spacing: 1.5px;
+    }
+
+    .Line {
+        position: absolute;
+        width: 210px;
+        height: 1px;
+        background-color: #ffffff;
+        left: 20px;
+        bottom: 0px;
+    }
+
+    .Menu {
+        position: absolute;
+        /* border: 1px solid rgba(139, 55, 55, 0); */
+        width: 40px;
+        height: 40px;
+        right: 15px;
+        top: 20px;
+    }
+
+    .Line1 {
+        position: absolute;
+        width: 22px;
+        height: 2px;
+        border-radius: 50px;
+        background-color: #DACAA2;
+        right: 2.5px;
+        top: 2px;
+    }
+
+    .Line2 {
+        position: absolute;
+        width: 22px;
+        height: 2px;
+        border-radius: 50px;
+        background-color: #DACAA2;
+        left: 7px;
+        top: 8.7px;
+    }
+
+    .Line3 {
+        position: absolute;
+        width: 22px;
+        height: 2px;
+        border-radius: 50px;
+        background-color: #DACAA2;
+        right: 0px;
+        top: 16px;
+    }
+
+    .MainDiv {
+        position: absolute;
+        width: 412px;
+        height: 914px;
+        background-color: black;
+        background-image: url("../Piccher/HomeBack.jpg");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        top: 0px;
+        overflow: hidden;
+    }
+
+    .CoverOp {
+        position: absolute;
+        width: 412px;
+        height: 914px;
+        top: 0px;
+        background-color: rgba(0, 0, 0, 0.459);
+    }
+
+    .CoverOp2 {
+        position: absolute;
+        width: 412px;
+        height: 914px;
+        top: 0px;
+        background-color: rgba(0, 0, 0, 0.459);
+    }
+
+    .Texts {
+        position: absolute;
+        width: 412px;
+        height: 100px;
+        /* border: 1px solid red; */
+        top: 180px;
+    }
+
+    .TextName {
+        /* position: absolute; */
+        color: #ffffff;
+        /* background-color: green; */
+        /* padding: 0px 39.5px; */
+        font-size: 21px;
+        /* background-color: red; */
+        margin-top: 90px;
+        text-align: center;
+        letter-spacing: 3px;
+
+    }
+
+    .DescriptionText {
+        color: #DACAA2;
+        /* background-color: red; */
+        margin-top: 82px;
+        font-size: 13px;
+        opacity: 0;
+        text-align: center;
+        letter-spacing: 4px;
+        transition: all 2.1s;
+    }
+
+    .AnimationScroll {
+        position: absolute;
+        width: 412px;
+        height: 100px;
+        /* border: 1px solid rgba(255, 0, 0, 0.425); */
+        top: 270px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .CylinderDiv {
+        width: 21px;
+        height: 50px;
+        border-radius: 80px;
+        border: 1px solid #ffffff;
+    }
+
+    .CircaDiv {
+        width: 13px;
+        height: 13px;
+        background-color: #ffffff;
+        border-radius: 50%;
+        margin-left: 3px;
+        margin-top: 3px;
+        transition: all .9s;
+    }
+
+    .MainDiv2 {
+        position: absolute;
+        width: 412px;
+        height: 914px;
+        top: 914px;
+        /* overflow: hidden; */
+        /* background-color: aqua; */
+        background-image: url("../Piccher/Home2.jpg");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .scrollDiv {
+        position: absolute;
+        width: 50px;
+        height: 400px;
+        /* background-color: red; */
+        /* border: 1px solid red; */
+        top: 250px;
+        left: -50px;
+        transition: all 1s;
+        /* 10px */
+    }
+
+    .LineScroll {
+        position: absolute;
+        width: 1.5px;
+        height: 400px;
+        left: 20px;
+        border-radius: 10px;
+        background-color: #DACAA2;
+    }
+
+    .CircaScroll {
+        position: absolute;
+        width: 22px;
+        height: 22px;
+        background-color: #DACAA2;
+        border-radius: 50%;
+        left: 10px;
+        top: 10px;
+    }
+
+    .TextMakeing {
+        position: absolute;
+        color: #ffff;
+        font-weight: 600;
+        font-size: 23px;
+        top: 31%;
+        right: 18%;
+        /* background-color: red; */
+        /* 18% */
+        letter-spacing: 1.5px;
+    }
+
+    .BoxText {
+        position: absolute;
+        border: 1px solid red;
+        width: 325px;
+        height: 325px;
+        top: 35%;
+        overflow: hidden;
+        left: 16%;
+    }
+
+    .MainBox {
+        width: 325px;
+        height: 1300px;
+        margin-top: -325px;
+        transition: all 1s;
+        background-color: black;
+    }
+
+    .FamilyBox{
+        position: absolute;
+        width: 310px;
+        height: 310px;
+        /* border: 1px solid red; */
+        top: 328px;
+        left: 64px;
+        /* overflow: hidden; */
+    }
+
+    .ChildBox{
+        position: absolute;
+        width: 310px;
+        height: 1550px;
+        /* border: 1px solid rgb(0, 0, 0); */
+    }
+    .MiniDiv1{
+        /* background-color: blue; */
+        border: 1px solid blue;
+        width: 100%;
+        height: 310px;
+    }
+    .MiniDiv2{
+        background-color: rgb(46, 218, 11);
+        width: 100%;
+        height: 310px;
+    }
+    .MiniDiv3{
+        background-color: rgb(226, 15, 209);
+        width: 100%;
+        height: 310px;
+    }
+    .MiniDiv4{
+        background-color: rgb(216, 160, 40);
+        width: 100%;
+        height: 310px;
+    }
+    .MiniDiv5{
+        background-color: rgb(54, 19, 207);
+        width: 100%;
+        height: 310px;
+    }
+
+}

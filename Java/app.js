@@ -1,0 +1,60 @@
+let CircaDivJS = document.querySelector(".CircaDiv");
+let TextWellcome = document.querySelector(".TextWel")
+let TextMeetingJS = document.querySelector(".TextMeeting");
+let TextNameJS = document.querySelector(".TextName");
+let scrollDivJS = document.querySelector(".scrollDiv");
+let TextMakeingJS = document.querySelector(".TextMakeing");
+let BoxTextJS = document.querySelector(".BoxText");
+let CircaScrollJS = document.querySelector(".CircaScroll");
+let DescriptionTextJS = document.querySelector(".DescriptionText")
+// .....................................
+TextNameJS.style.marginTop = "50px";
+TextWellcome.style.left = "22px";
+
+setTimeout(() => {
+    TextNameJS.style.marginTop = "10px";
+    setTimeout(() => {
+        DescriptionTextJS.style.opacity = 1 ;
+        DescriptionTextJS.style.marginTop = "8px"
+    }, 50);
+}, 1700);
+
+// ....................................
+function animation() {
+    setTimeout(() => {
+        CircaDivJS.style.marginTop = "31px";
+        setTimeout(() => {
+            CircaDivJS.style.marginTop = "3px";
+        }, 1000);
+    }, 2000);
+}
+
+for (let i = 0; i < 2; i++) {
+    setTimeout(() => {
+        animation();
+    }, i * 5000);
+}
+
+document.addEventListener("scroll", function () {
+
+    console.log(document.documentElement.scrollTop);
+
+    if (document.documentElement.scrollTop > 754) {
+        TextWellcome.style.left = "-80px";
+        TextMeetingJS.style.left = "22px";
+    }
+    if (document.documentElement.scrollTop < 754) {
+        TextWellcome.style.left = "22px";
+        TextMeetingJS.style.left = "-170px";
+    }
+    if (document.documentElement.scrollTop > 821) {
+        scrollDivJS.style.left= "10px";
+        // TextMakeingJS.style.right = "18%";
+    }
+    if (document.documentElement.scrollTop > 893) {
+        setTimeout(() => {
+            CircaScrollJS.style.top
+        }, 1000);
+    }
+
+})
