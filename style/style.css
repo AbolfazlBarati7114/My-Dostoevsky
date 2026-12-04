@@ -18,11 +18,12 @@
 
     .Header {
         position: relative;
-        /* background-color: rgba(165, 96, 96, 0.781); */
+        background-color: rgba(0, 0, 0, 0.534);
         width: 412px;
         z-index: 10;
-        height: 47px;
+        height: 60px;
         position: fixed;
+        
     }
 
     .TextWel {
@@ -51,7 +52,7 @@
         height: 1px;
         background-color: #ffffff;
         left: 20px;
-        bottom: 0px;
+        bottom: 18px;
     }
 
     .Menu {
@@ -127,7 +128,11 @@
         width: 412px;
         height: 100px;
         /* border: 1px solid red; */
-        top: 180px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        top: 210px;
     }
 
     .TextName {
@@ -159,7 +164,7 @@
         width: 412px;
         height: 100px;
         /* border: 1px solid rgba(255, 0, 0, 0.425); */
-        top: 270px;
+        top: 330px;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -260,20 +265,22 @@
         position: absolute;
         width: 310px;
         height: 310px;
-        /* border: 1px solid red; */
+        border: 1px solid red;
         top: 328px;
         left: 64px;
-        /* overflow: hidden; */
+        overflow: hidden;
     }
 
     .ChildBox{
         position: absolute;
         width: 310px;
         height: 1550px;
-        /* border: 1px solid rgb(0, 0, 0); */
+        /* border: 1px solid rgb(212, 18, 18); */
+        /* overflow: hidden; */
     }
     .MiniDiv1{
         /* background-color: blue; */
+        /* overflow: hidden; */
         border: 1px solid blue;
         width: 100%;
         height: 310px;
