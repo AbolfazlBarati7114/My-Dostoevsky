@@ -7,6 +7,7 @@ let TextMakeingJS = document.querySelector(".TextMakeing");
 let BoxTextJS = document.querySelector(".BoxText");
 let CircaScrollJS = document.querySelector(".CircaScroll");
 let DescriptionTextJS = document.querySelector(".DescriptionText")
+let ChildBoxJS = document.querySelector(".ChildBox")
 // .....................................
 TextNameJS.style.marginTop = "50px";
 TextWellcome.style.left = "22px";
@@ -49,6 +50,10 @@ document.addEventListener("scroll", function () {
     }
     if (document.documentElement.scrollTop > 821) {
         scrollDivJS.style.left= "10px";
+        ChildBoxJS.style.transition = "all 1s"
+        setTimeout(() => {
+            ChildBoxJS.style.top = "-314px";
+        }, 10000);
         // TextMakeingJS.style.right = "18%";
     }
     if (document.documentElement.scrollTop > 893) {

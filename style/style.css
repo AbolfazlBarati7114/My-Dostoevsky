@@ -23,7 +23,7 @@
         z-index: 10;
         height: 60px;
         position: fixed;
-        
+
     }
 
     .TextWel {
@@ -236,21 +236,11 @@
         color: #ffff;
         font-weight: 600;
         font-size: 23px;
-        top: 31%;
+        top: 30%;
         right: 18%;
         /* background-color: red; */
         /* 18% */
         letter-spacing: 1.5px;
-    }
-
-    .BoxText {
-        position: absolute;
-        border: 1px solid red;
-        width: 325px;
-        height: 325px;
-        top: 35%;
-        overflow: hidden;
-        left: 16%;
     }
 
     .MainBox {
@@ -261,46 +251,63 @@
         background-color: black;
     }
 
-    .FamilyBox{
+    .FamilyBox {
         position: absolute;
         width: 310px;
         height: 310px;
-        border: 1px solid red;
-        top: 328px;
+        /* border: 1px solid black; */
+        top: 340px;
         left: 64px;
         overflow: hidden;
     }
 
-    .ChildBox{
+    .ChildBox {
         position: absolute;
         width: 310px;
         height: 1550px;
         /* border: 1px solid rgb(212, 18, 18); */
-        /* overflow: hidden; */
+        transition: all 1s;
+        /* top: -314px; */
+        /* left:40px; */
+        overflow: hidden;
     }
-    .MiniDiv1{
+
+    .MiniDiv1 {
         /* background-color: blue; */
-        /* overflow: hidden; */
-        border: 1px solid blue;
+        width: 100%;
+        padding-top: 20px;
+        height: 310px;
+    }
+
+    .MiniDiv1 p {
+        padding-left: 12px;
+        line-height: 35px;
+    }
+
+    .MiniDiv2 {
+        /* background-color: rgb(46, 218, 11); */
         width: 100%;
         height: 310px;
     }
-    .MiniDiv2{
-        background-color: rgb(46, 218, 11);
+
+    .MiniDiv2 p {
+        padding-left: 12px;
+        line-height: 35px;
+    }
+
+    .MiniDiv3 {
+        /* background-color: rgb(226, 15, 209); */
         width: 100%;
         height: 310px;
     }
-    .MiniDiv3{
-        background-color: rgb(226, 15, 209);
-        width: 100%;
-        height: 310px;
-    }
-    .MiniDiv4{
+
+    .MiniDiv4 {
         background-color: rgb(216, 160, 40);
         width: 100%;
         height: 310px;
     }
-    .MiniDiv5{
+
+    .MiniDiv5 {
         background-color: rgb(54, 19, 207);
         width: 100%;
         height: 310px;
