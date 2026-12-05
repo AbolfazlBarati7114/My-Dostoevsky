@@ -186,13 +186,24 @@
         margin-top: 3px;
         transition: all .9s;
     }
-
+    .MainTitleByMain2{
+        width: 100%;
+        height: 80px;
+        /* background-color: red; */
+        /* border: 1px solid red; */
+        margin-top: 120px;
+        position: relative;
+        z-index: 100;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
     .MainDiv2 {
         position: absolute;
         width: 412px;
         height: 914px;
         top: 914px;
-        /* overflow: hidden; */
+        overflow: hidden;
         /* background-color: aqua; */
         background-image: url("../Piccher/Home2.jpg");
         background-position: center;
@@ -206,7 +217,7 @@
         height: 400px;
         /* background-color: red; */
         /* border: 1px solid red; */
-        top: 250px;
+        top: 270px;
         left: -50px;
         transition: all 1s;
         /* 10px */
@@ -215,7 +226,7 @@
     .LineScroll {
         position: absolute;
         width: 1.5px;
-        height: 400px;
+        height: 380px;
         left: 20px;
         border-radius: 10px;
         background-color: #DACAA2;
@@ -229,15 +240,15 @@
         border-radius: 50%;
         left: 10px;
         top: 10px;
+        transition: all 1s;
     }
 
     .TextMakeing {
-        position: absolute;
+        /* position: absolute; */
         color: #ffff;
         font-weight: 600;
-        font-size: 23px;
-        top: 30%;
-        right: 18%;
+        font-size: 26px;
+        top: 3%;
         /* background-color: red; */
         /* 18% */
         letter-spacing: 1.5px;
@@ -255,10 +266,12 @@
         position: absolute;
         width: 310px;
         height: 310px;
-        /* border: 1px solid black; */
-        top: 340px;
+        /* border: 1px solid rgb(209, 18, 18); */
+        top: 360px;
+        border-top: 1px solid red;
         left: 64px;
         overflow: hidden;
+        transition: all 0.8s;
     }
 
     .ChildBox {
@@ -266,7 +279,7 @@
         width: 310px;
         height: 1550px;
         /* border: 1px solid rgb(212, 18, 18); */
-        transition: all 1s;
+        transition: all .9s;
         /* top: -314px; */
         /* left:40px; */
         overflow: hidden;
@@ -292,13 +305,18 @@
 
     .MiniDiv2 p {
         padding-left: 12px;
-        line-height: 35px;
+        line-height: 33px;
     }
 
     .MiniDiv3 {
-        /* background-color: rgb(226, 15, 209); */
+        /* border: 1px solid rgb(226, 15, 209); */
         width: 100%;
         height: 310px;
+    }
+
+     .MiniDiv3 p {
+        padding-left: 12px;
+        line-height: 33px;
     }
 
     .MiniDiv4 {

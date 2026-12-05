@@ -15,7 +15,7 @@ TextWellcome.style.left = "22px";
 setTimeout(() => {
     TextNameJS.style.marginTop = "10px";
     setTimeout(() => {
-        DescriptionTextJS.style.opacity = 1 ;
+        DescriptionTextJS.style.opacity = 1;
         DescriptionTextJS.style.marginTop = "8px"
     }, 50);
 }, 1700);
@@ -49,17 +49,24 @@ document.addEventListener("scroll", function () {
         TextMeetingJS.style.left = "-170px";
     }
     if (document.documentElement.scrollTop > 821) {
-        scrollDivJS.style.left= "10px";
+        let FamilyBoxJS = document.querySelector(".FamilyBox");
+        scrollDivJS.style.left = "10px";
         ChildBoxJS.style.transition = "all 1s"
+        TextMakeingJS.style.right = "18%";
         setTimeout(() => {
             ChildBoxJS.style.top = "-314px";
+            CircaScrollJS.style.top = "50px";
+            // FamilyBoxJS.style.top = "305px";
+        }, 5000);
+         setTimeout(() => {
+            ChildBoxJS.style.top = "-628px";
+            CircaScrollJS.style.top = "90px";
+            // FamilyBoxJS.style.top = "305px";
         }, 10000);
-        // TextMakeingJS.style.right = "18%";
     }
-    if (document.documentElement.scrollTop > 893) {
-        setTimeout(() => {
-            CircaScrollJS.style.top
-        }, 1000);
-    }
+    // if (document.documentElement.scrollTop > 893) {
+    //     setTimeout(() => {
+    //     }, 1000);
+    // }
 
 })
