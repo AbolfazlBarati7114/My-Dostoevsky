@@ -340,6 +340,7 @@
         height: 1550px;
         /* border: 1px solid rgb(212, 18, 18); */
         transition: all .9s;
+        /* top: 0.8px; */
         top: 0.8px;
         /* top: -314px; */
         /* left:40px; */
@@ -386,8 +387,13 @@
         height: 310px;
     }
 
+    .MiniDiv4 p {
+        padding-left: 12px;
+        line-height: 30px;
+    }
+
     .MiniDiv5 {
-        background-color: rgb(54, 19, 207);
+        /* background-color: rgb(54, 19, 207); */
         width: 100%;
         height: 310px;
     }
