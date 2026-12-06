@@ -9,6 +9,9 @@ let CircaScrollJS = document.querySelector(".CircaScroll");
 let DescriptionTextJS = document.querySelector(".DescriptionText")
 let ChildBoxJS = document.querySelector(".ChildBox");
 let ScrollBarTitleJS = document.querySelector(".ScrollBarTitle");
+let MainTitleByMain2JS = document.querySelector(".MainTitleByMain2");
+let FamilyBoxJS = document.querySelector(".FamilyBox");
+
 // .....................................
 TextNameJS.style.marginTop = "50px";
 TextWellcome.style.left = "22px";
@@ -38,26 +41,26 @@ for (let i = 0; i < 2; i++) {
 }
 
 function Settimeout() {
+    ChildBoxJS.style.top = "0px";
     setTimeout(() => {
         ChildBoxJS.style.top = "-314px";
         CircaScrollJS.style.top = "50px";
         // FamilyBoxJS.style.top = "305px";
         ScrollBarTitleJS.style.left = "-412px"
-    }, 5000);
+    }, 8000);
     setTimeout(() => {
         ChildBoxJS.style.top = "-628px";
         CircaScrollJS.style.top = "90px";
         ScrollBarTitleJS.style.left = "-824px"
 
         // FamilyBoxJS.style.top = "305px";
-    }, 10000);
+    }, 16000);
     setTimeout(() => {
-        ScrollBarTitleJS.style.left = "-1236px"
-
-    }, 15000);
+        ScrollBarTitleJS.style.left = "-1236px";
+    }, 24000);
     setTimeout(() => {
         ScrollBarTitleJS.style.left = "-1648px"
-    }, 20000);
+    }, 32000);
 }
 let executes = false;
 document.addEventListener("scroll", function () {
@@ -72,9 +75,11 @@ document.addEventListener("scroll", function () {
         TextWellcome.style.left = "22px";
         TextMeetingJS.style.left = "-170px";
     }
-    if (document.documentElement.scrollTop > 821 && !executes) {
-        let FamilyBoxJS = document.querySelector(".FamilyBox");
+    if (document.documentElement.scrollTop > 717 && !executes) {
         scrollDivJS.style.left = "10px";
+        MainTitleByMain2JS.style.left = "0px";
+        FamilyBoxJS.style.opacity = 1;
+        FamilyBoxJS.style.top = "350px";
         ChildBoxJS.style.transition = "all 1s"
         TextMakeingJS.style.right = "18%";
         Settimeout();

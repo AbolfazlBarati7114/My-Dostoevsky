@@ -190,14 +190,11 @@
     .MainTitleByMain2 {
         width: 100%;
         height: 80px;
-        /* background-color: red; */
-        /* border: 1px solid red; */
         margin-top: 270px;
         position: relative;
         z-index: 100;
-        /* display: flex;
-        justify-content: center;
-        align-items: center; */
+        left: 412px;
+        transition: all 1s;
     }
 
     .ScrollBarTitle {
@@ -329,11 +326,12 @@
         width: 310px;
         height: 310px;
         /* border: 1px solid rgb(209, 18, 18); */
-        top: 350px;
-        /* border-top: 1px solid red; */
+        top: 500px;
+        /* 350px */
         left: 64px;
+        opacity: 0;
         overflow: hidden;
-        transition: all 0.8s;
+        transition: all 1s;
     }
 
     .ChildBox {
@@ -342,6 +340,7 @@
         height: 1550px;
         /* border: 1px solid rgb(212, 18, 18); */
         transition: all .9s;
+        top: 0.8px;
         /* top: -314px; */
         /* left:40px; */
         overflow: hidden;
