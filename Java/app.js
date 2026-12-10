@@ -60,6 +60,7 @@ function Settimeout() {
         ScrollBarTitleJS.style.left = "-1236px";
     }, 24000);
     setTimeout(() => {
+        ChildBoxJS.style.top = "-1260px";
         ScrollBarTitleJS.style.left = "-1648px";
         CircaScrollJS.style.top = "340px";
     }, 32000);

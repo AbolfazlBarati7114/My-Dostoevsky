@@ -301,18 +301,23 @@
         font-size: 24px;
         color: #DACAA2;
     }
-    .Beginning{
+
+    .Beginning {
         transform: translateX(-55px);
     }
-    .Suffering{
+
+    .Suffering {
         transform: translateX(-20px);
     }
-    .BPages{
+
+    .BPages {
         transform: translateX(-26px);
     }
-    .BTime{
+
+    .BTime {
         transform: translateX(-55px);
     }
+
     .MainBox {
         width: 325px;
         height: 1300px;
@@ -351,12 +356,15 @@
         /* background-color: blue; */
         width: 100%;
         padding-top: 20px;
+        /* border: 1px solid red; */
         height: 310px;
     }
 
     .MiniDiv1 p {
         padding-left: 12px;
         line-height: 35px;
+        /* border: 1px solid red; */
+        margin-top: -20px;
     }
 
     .MiniDiv2 {
@@ -396,6 +404,14 @@
         /* background-color: rgb(54, 19, 207); */
         width: 100%;
         height: 310px;
+        /* border: 1px solid white; */
+    }
+
+    .MiniDiv5 p {
+        padding-left: 12px;
+        line-height: 30px;
+        /* background-color: red; */
+        margin-top: 9px;
     }
 
 }
